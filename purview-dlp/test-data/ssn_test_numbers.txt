@@ -1,0 +1,9 @@
+Employee Records - TEST DATA ONLY (fictional)
+
+Employee Name			SSN				Date of Birth
+Test Person One			SSN: 452-38-1796		04/12/1985
+Test Person Two			SSN: 301-77-5248		11/03/1990
+Test Person Three		Social Security Number: 574-12-6083		07/21/1978
+Test Person Four		SSN: 218-63-4905		02/14/1988
+Test Person Five		Social Security Number: 413-56-8821		09/30/1992
+Test Person Six			SSN: 520-94-1637		01/08/1983
