@@ -1,0 +1,2 @@
+# Keep the exact bytes: line endings change character distances, and so the match results
+purview-custom-sit/mrn_test.txt -text
